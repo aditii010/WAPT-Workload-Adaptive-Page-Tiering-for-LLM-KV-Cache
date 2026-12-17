@@ -96,3 +96,8 @@ The allocator study (cells 11 onwards) runs on a laptop in seconds.
 ## Author
 
 **Aditi Sikarwar**, Thapar Institute of Engineering and Technology
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
