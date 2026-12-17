@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-wapt-dark.svg">
-  <img alt="WAPT++ cuts peak KV-cache internal fragmentation by 56 percent against 16-token pages on mixed traffic" src="assets/card-wapt-light.svg" width="560">
+  <img alt="WAPT++ cuts peak KV-cache internal fragmentation by 56 percent against 16-token pages on mixed traffic" src="assets/card-wapt-light.svg" width="100%">
 </picture>
 
 </div>
